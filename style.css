@@ -1,0 +1,78 @@
+.container{
+    background-color: beige;
+}
+.text{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+}
+.text1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+}
+.text2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+}
+.text3{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 20px;
+    background-color: white;
+}
+.le{
+    background-color:#8b2c2c;
+    color: white;
+    text-align: center;
+    padding: 100px;
+}
+.la{
+    text-align: center;
+    margin: 90px 155px;
+}
+.la1{
+    margin-left: 11%;
+    margin: auto;
+}
+.au{
+    color: #8b2c2c;
+    font-size: 26px;
+}
+al{
+    font-size: 16px;
+}
+button{
+    background: #8b2c2c;
+    color: white;
+    text-decoration: none;
+    padding: 15px 70px;
+    margin-left: 170px;
+}
+span{
+    color: blue;
+}
+.elle{
+    margin: auto;
+    margin-left: 20%;
+}
+.ceux{
+    margin-left: 45%;
+}
+.ces{
+    margin-left: 10%;
+    
+}
+footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+    background-color: rgb(72, 72, 69);
+    color: rgba(255, 255, 255, 0.792);
+}
+.celle{
+    background-color: white;
+    color: black;
+    margin-left: 27%;
+}
